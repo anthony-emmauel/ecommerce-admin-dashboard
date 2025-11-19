@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Order Management</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header container">
+        <div>
+          <h1>Order Management</h1>
+          <p class="text-muted">Track and manage customer orders</p>
+        </div>
+      </header>
+
+      <section class="container">
+        <!-- Toolbar -->
+        <div class="toolbar">
+          <div class="search">
+            <span class="search-icon">🔍</span>
+            <input
+              type="text"
+              placeholder="Search orders or customers..."
+              aria-label="Search orders or customers"
+            />
+          </div>
+
+          <div class="toolbar-actions">
+            <button class="btn btn-ghost">
+              <span class="btn-icon">⚙️</span>
+              <span>All Orders ▾</span>
+            </button>
+            <button class="btn btn-ghost">
+              <span class="btn-icon">⬇️</span>
+              <span>Export</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Main grid -->
+        <section class="layout-grid">
+          <!-- Orders table -->
+          <section class="card">
+            <div class="table-wrapper">
+              <table class="orders-table">
+                <thead>
+                  <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Date</th>
+                    <th>Total</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="is-selected">
+                    <td>ORD-2401</td>
+                    <td>Sarah Johnson</td>
+                    <td>Oct 8, 2025</td>
+                    <td>$249.99</td>
+                    <td><span class="status status-shipped">Shipped</span></td>
+                  </tr>
+                  <tr>
+                    <td>ORD-2402</td>
+                    <td>Michael Chen</td>
+                    <td>Oct 8, 2025</td>
+                    <td>$129.50</td>
+                    <td><span class="status status-pending">Pending</span></td>
+                  </tr>
+                  <tr>
+                    <td>ORD-2403</td>
+                    <td>Emma Williams</td>
+                    <td>Oct 7, 2025</td>
+                    <td>$459.00</td>
+                    <td><span class="status status-shipped">Shipped</span></td>
+                  </tr>
+                  <tr>
+                    <td>ORD-2404</td>
+                    <td>James Rodriguez</td>
+                    <td>Oct 7, 2025</td>
+                    <td>$89.99</td>
+                    <td>
+                      <span class="status status-cancelled">Cancelled</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>ORD-2405</td>
+                    <td>Olivia Martinez</td>
+                    <td>Oct 6, 2025</td>
+                    <td>$324.75</td>
+                    <td><span class="status status-pending">Pending</span></td>
+                  </tr>
+                  <tr>
+                    <td>ORD-2406</td>
+                    <td>David Kim</td>
+                    <td>Oct 6, 2025</td>
+                    <td>$199.99</td>
+                    <td><span class="status status-shipped">Shipped</span></td>
+                  </tr>
+                  <tr>
+                    <td>ORD-2407</td>
+                    <td>Sophia Anderson</td>
+                    <td>Oct 5, 2025</td>
+                    <td>$549.00</td>
+                    <td><span class="status status-shipped">Shipped</span></td>
+                  </tr>
+                  <tr>
+                    <td>ORD-2408</td>
+                    <td>Robert Taylor</td>
+                    <td>Oct 5, 2025</td>
+                    <td>$74.50</td>
+                    <td>
+                      <span class="status status-cancelled">Cancelled</span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Customer details panel -->
+          <aside class="card details-card">
+            <header class="details-header">
+              <div>
+                <p class="details-title">Customer Details</p>
+                <p class="details-subtitle">Order ORD-2401</p>
+              </div>
+              <span class="status status-shipped">Shipped</span>
+            </header>
+
+            <section class="details-block">
+              <p class="details-label">Customer Name</p>
+              <p>Sarah Johnson</p>
+            </section>
+
+            <section class="details-block">
+              <p class="details-label">Email</p>
+              <p>sarah.j@example.com</p>
+            </section>
+
+            <section class="details-block">
+              <p class="details-label">Phone</p>
+              <p>+1 (555) 123-4567</p>
+            </section>
+
+            <section class="details-block">
+              <p class="details-label">Shipping Address</p>
+              <p>742 Evergreen Terrace, Springfield, IL 62701</p>
+            </section>
+
+            <section class="details-block">
+              <p class="details-label">Order Date</p>
+              <p>October 8, 2025</p>
+            </section>
+
+            <section class="details-block inline">
+              <div>
+                <p class="details-label">Items</p>
+                <p>3</p>
+              </div>
+              <div>
+                <p class="details-label">Total</p>
+                <p class="details-total">$249.99</p>
+              </div>
+            </section>
+
+            <div class="details-actions">
+              <button class="btn btn-primary w-full">View Order Details</button>
+              <button class="btn btn-outline w-full">Contact Customer</button>
+            </div>
+          </aside>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
